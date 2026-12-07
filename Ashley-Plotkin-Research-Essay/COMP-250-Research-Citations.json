@@ -246,5 +246,21 @@
     "volume": "21",
     "article-number": "14",
     "DOI": "10.1186/s41239-024-00446-5"
+  },
+  {
+    "id": "unesco2024",
+    "type": "report",
+    "author": [
+      {"family": "Miao", "given": "Fengchun"},
+      {"family": "Shiohira", "given": "Kelly"},
+      {"family": "Lao", "given": "Natalie"}
+    ],
+    "issued": {
+      "date-parts": [[2024]]
+    },
+    "title": "AI Competency Framework for Students",
+    "publisher": "UNESCO",
+    "publisher-place": "Paris",
+    "URL": "https://unesdoc.unesco.org/ark:/48223/pf0000391105"
   }
 ]
