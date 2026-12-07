@@ -228,5 +228,23 @@
     "title": "High School Students' Use and Impressions of AI Tools",
     "publisher": "ACT, Inc.",
     "URL": "https://eric.ed.gov/?id=ED638428"
+  },
+  {
+    "id": "programming2024",
+    "type": "article-journal",
+    "author": [
+      {"family": "Sun", "given": "Dan"},
+      {"family": "Boudouaia", "given": "Azzeddine"},
+      {"family": "Zhu", "given": "Chengcong"},
+      {"family": "Li", "given": "Yan"}
+    ],
+    "issued": {
+      "date-parts": [[2024]]
+    },
+    "title": "Would ChatGPT-facilitated programming mode impact college students’ programming behaviors, performances, and perceptions? An empirical study",
+    "container-title": "International Journal of Educational Technology in Higher Education",
+    "volume": "21",
+    "article-number": "14",
+    "DOI": "10.1186/s41239-024-00446-5"
   }
 ]
