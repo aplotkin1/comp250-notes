@@ -18,6 +18,7 @@
     "title": "Generative AI Use in K-12 Education: A Systematic Review",
     "container-title": "Frontiers in Education",
     "volume": "10",
+    "page": "1647573",
     "DOI": "10.3389/feduc.2025.1647573"
   },
   {
@@ -41,7 +42,9 @@
       ]
     },
     "title": "A Systematic Literature Review of Generative AI Risks and Harms for Youth",
-    "container-title": "Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems",
+    "container-title": "Proceedings of the Extended Abstracts of the 2026 CHI Conference on Human Factors in Computing Systems",
+    "publisher": "Association for Computing Machinery",
+    "page": "1-22",
     "DOI": "10.1145/3772363.3798673"
   },
   {
@@ -96,6 +99,7 @@
     },
     "title": "Investigating ChatGPT Usage in High Schools: Student Perspectives on Policy and Practice",
     "container-title": "Proceedings of the 2026 ACM Conference on Fairness, Accountability, and Transparency",
+    "publisher": "Association for Computing Machinery",
     "page": "2980-3004",
     "DOI": "10.1145/3805689.3812305"
   },
@@ -163,6 +167,7 @@
     "title": "Secondary School Students' Perceptions of Their Usage of Artificial Intelligence-Based ChatGPT in Mathematics Learning",
     "container-title": "Journal of Education",
     "issue": "98",
+    "page": "124-146",
     "DOI": "10.17159/2520-9868/i98a07"
   },
   {
@@ -184,6 +189,7 @@
     "title": "Generative AI in Children's Creative Collaboration: Impact, Perception, and Design Guidelines",
     "container-title": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
     "publisher": "Association for Computing Machinery",
+    "page": "1-23",
     "DOI": "10.1145/3772318.3790907"
   },
   {
@@ -244,7 +250,7 @@
     "title": "Would ChatGPT-facilitated programming mode impact college students’ programming behaviors, performances, and perceptions? An empirical study",
     "container-title": "International Journal of Educational Technology in Higher Education",
     "volume": "21",
-    "article-number": "14",
+    "page": "14",
     "DOI": "10.1186/s41239-024-00446-5"
   },
   {
