@@ -164,5 +164,45 @@
     "container-title": "Journal of Education",
     "issue": "98",
     "DOI": "10.17159/2520-9868/i98a07"
+  },
+  {
+    "id": "yoo2026",
+    "type": "paper-conference",
+    "author": [
+      {"family": "Yoo", "given": "Daeun"},
+      {"family": "Newman", "given": "Michele"},
+      {"family": "Pitt", "given": "Caroline"},
+      {"family": "Vo", "given": "Kevin Huu"},
+      {"family": "Zhang", "given": "Michelle"},
+      {"family": "Kim", "given": "Michelle"},
+      {"family": "Davis", "given": "Katie"},
+      {"family": "Yip", "given": "Jason C."}
+    ],
+    "issued": {
+      "date-parts": [[2026]]
+    },
+    "title": "Generative AI in Children's Creative Collaboration: Impact, Perception, and Design Guidelines",
+    "container-title": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+    "publisher": "Association for Computing Machinery",
+    "DOI": "10.1145/3772318.3790907"
+  },
+  {
+    "id": "kapur2010",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Kapur",
+        "given": "Manu"
+      }
+    ],
+    "issued": {
+      "date-parts": [[2010]]
+    },
+    "title": "Productive Failure in Mathematical Problem Solving",
+    "container-title": "Instructional Science",
+    "volume": "38",
+    "issue": "6",
+    "page": "523-550",
+    "DOI": "10.1007/s11251-009-9093-x"
   }
 ]
