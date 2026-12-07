@@ -204,5 +204,29 @@
     "issue": "6",
     "page": "523-550",
     "DOI": "10.1007/s11251-009-9093-x"
+  },
+  {
+    "id": "schiel2023",
+    "type": "report",
+    "author": [
+      {
+        "family": "Schiel",
+        "given": "Jeff"
+      },
+      {
+        "family": "Bobek",
+        "given": "Becky L."
+      },
+      {
+        "family": "Schnieders",
+        "given": "Joyce Z."
+      }
+    ],
+    "issued": {
+      "date-parts": [[2023, 12]]
+    },
+    "title": "High School Students' Use and Impressions of AI Tools",
+    "publisher": "ACT, Inc.",
+    "URL": "https://eric.ed.gov/?id=ED638428"
   }
 ]
