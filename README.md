@@ -87,7 +87,22 @@ This project helped me develop my ability to construct an academic argument, eva
 
 As part of the research project, I also developed a presentation communicating my research findings, main argument, and recommendations.
 
-### 6. Resume and GitHub Pages
+### 6. Final Research Presentation
+
+[**View Research Presentation**](./Ashley-Plotkin-Research-Presentation)
+
+For my final research presentation, I summarized my research on generative AI in education and presented my argument for age-appropriate AI regulations.
+
+The presentation focused on:
+
+- The benefits and risks of generative AI in education.
+- Differences in AI use across K–8, high school, and higher education.
+- Scholarly research and educational policies.
+- Recommendations for responsible and age-appropriate AI use.
+
+This assignment helped me strengthen my presentation skills and communicate academic research through visual aids and clear explanations.
+
+### 7. Resume and GitHub Pages
 
 [**View Resume**](./RESUME.md)
 
